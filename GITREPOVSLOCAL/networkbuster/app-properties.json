@@ -1,0 +1,108 @@
+{
+  "app": {
+    "name": "NetworkBuster Admin Device Registry",
+    "version": "2.0.0",
+    "description": "Professional OS imaging tool with AI agent capabilities and WebGPU acceleration",
+    "author": "NetworkBuster Team",
+    "license": "MIT"
+  },
+  "features": {
+    "usbImaging": {
+      "webusb": true,
+      "fileSystemAccess": true,
+      "supportedDevices": ["USB drives", "SD cards", "External HDD"],
+      "maxConcurrent": 5
+    },
+    "aiAgent": {
+      "enabled": true,
+      "learning": {
+        "model": "neural-network",
+        "experienceBuffer": 1000,
+        "confidenceThreshold": 0.8
+      },
+      "decisionEngine": {
+        "rules": ["security", "performance", "compatibility"],
+        "riskTolerance": 0.3
+      },
+      "communication": {
+        "protocols": ["websocket", "mqtt", "http"],
+        "encryption": "tls"
+      }
+    },
+    "webgpu": {
+      "enabled": true,
+      "features": ["compute", "rendering", "aiAcceleration"],
+      "fallback": "cpu",
+      "canvasSize": {
+        "width": 800,
+        "height": 600
+      }
+    },
+    "operatingSystems": {
+      "count": 40,
+      "categories": ["linux", "windows", "macos", "bsd", "utility", "android", "chrome"],
+      "customSupport": true
+    }
+  },
+  "ui": {
+    "theme": "dark",
+    "responsive": true,
+    "animations": true,
+    "accessibility": {
+      "keyboard": true,
+      "screenReader": true,
+      "highContrast": false
+    }
+  },
+  "performance": {
+    "targetFps": 60,
+    "memoryLimit": "512MB",
+    "workerThreads": 4,
+    "caching": {
+      "osImages": true,
+      "aiModels": true,
+      "userSettings": true
+    }
+  },
+  "security": {
+    "httpsOnly": true,
+    "csp": true,
+    "cors": "strict",
+    "webusbPolicy": "user-gesture",
+    "dataEncryption": "aes-256"
+  },
+  "deployment": {
+    "platforms": ["vercel", "netlify", "github-pages"],
+    "buildTools": ["vite", "webpack"],
+    "ci": ["github-actions"],
+    "environments": ["development", "staging", "production"]
+  },
+  "apis": {
+    "webusb": {
+      "version": "1.0",
+      "permissions": ["usb"]
+    },
+    "filesystem": {
+      "version": "1.0",
+      "permissions": ["read", "write"]
+    },
+    "webgpu": {
+      "version": "1.0",
+      "features": ["gpu"]
+    },
+    "notifications": {
+      "version": "1.0",
+      "permissions": ["notifications"]
+    }
+  },
+  "compatibility": {
+    "browsers": ["chrome", "edge", "firefox"],
+    "minVersions": {
+      "chrome": 91,
+      "edge": 91,
+      "firefox": 90
+    },
+    "mobile": false,
+    "desktop": true
+  }
+}

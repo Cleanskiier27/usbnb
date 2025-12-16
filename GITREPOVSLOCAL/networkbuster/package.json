@@ -1,0 +1,19 @@
+{
+  "name": "networkbuster",
+  "version": "1.0.0",
+  "description": "NetworkBuster Admin Device Registry - Professional OS imaging tool with AI agent capabilities",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "serve": "python -m http.server 8000"
+  },
+  "devDependencies": {
+    "vite": "^5.0.0"
+  },
+  "dependencies": {},
+  "keywords": ["usb", "imaging", "os", "ai", "webgpu"],
+  "author": "NetworkBuster Team",
+  "license": "MIT"
+}
